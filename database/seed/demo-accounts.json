@@ -1,0 +1,18 @@
+{
+  "note": "Made-up accounts for the demo. All thirteen are shown on the sign-in page as buttons, each under the department of its role. The admin has no password here and needs none: the button signs in without one. A public site must take the admin's button away with HOMEIFICATION_DEMO_ADMIN_BUTTON=off, and give the admin a password with HOMEIFICATION_ADMIN_PASSWORD.",
+  "accounts": [
+    { "key": "maya", "label": "Maya, a customer", "opens": "Her quote, agreement, test list and tickets", "customerEmail": "maya.okafor@example.com", "password": "maya-lights-off-2027" },
+    { "key": "sales-specialist", "label": "Sales specialist", "opens": "New requests, calls, requirements and quotes", "personEmail": "priya.raman@homeification.example", "password": "priya-first-call-2027" },
+    { "key": "sales-manager", "label": "Sales manager", "opens": "Quotes above $5,000, and quotes that are late", "personEmail": "grace.liu@homeification.example", "password": "grace-checks-quotes-2027" },
+    { "key": "project-specialist", "label": "Project specialist", "opens": "Each installation as a project, and its team", "personEmail": "elena.petrova@homeification.example", "password": "elena-plans-it-2027" },
+    { "key": "supply-chain-specialist", "label": "Supply chain specialist", "opens": "Orders, and what arrived", "personEmail": "omar.haddad@homeification.example", "password": "omar-checks-the-box-2027" },
+    { "key": "installation-specialist", "label": "Installation specialist", "opens": "Visits, installations, smart devices and fixes", "personEmail": "dana.brooks@homeification.example", "password": "dana-at-nine-2027" },
+    { "key": "installation-manager", "label": "Installation manager", "opens": "The crews, and who goes when someone is away", "personEmail": "luis.ortega@homeification.example", "password": "luis-four-crews-2027" },
+    { "key": "accounting-associate", "label": "Accounting associate", "opens": "Payments and refunds paid", "personEmail": "amara.nwosu@homeification.example", "password": "amara-both-halves-2027" },
+    { "key": "customer-support-specialist", "label": "Customer support specialist", "opens": "Tickets, and refunds up to $100", "personEmail": "sam.carter@homeification.example", "password": "sam-solves-it-2027" },
+    { "key": "customer-support-manager", "label": "Customer support manager", "opens": "Larger refunds, and what the policy doesn't cover", "personEmail": "ruth.cohen@homeification.example", "password": "ruth-decides-2027" },
+    { "key": "customer-experience-specialist", "label": "Customer experience specialist", "opens": "Help articles, and customers' answers", "personEmail": "kenji.tanaka@homeification.example", "password": "kenji-asks-if-happy-2027" },
+    { "key": "ceo", "label": "Chief executive officer", "opens": "The results of each week", "personEmail": "victor.adeyemi@homeification.example", "password": "victor-every-week-2027" },
+    { "key": "admin", "label": "Cyber security specialist", "opens": "Accounts, who may do what, the history, and the demo's clock", "personEmail": "ines.moreau@homeification.example", "admin": true }
+  ]
+}

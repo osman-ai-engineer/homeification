@@ -1,0 +1,14 @@
+{
+  "note": "The outlet guide as the customer's journey gives it. The backend loads it into an empty table, and again when the demo starts over.",
+  "machines": [
+    { "name": "Fridge and freezer", "behaviour": "Always on" },
+    { "name": "Wi-Fi router and the hub", "behaviour": "Always on" },
+    { "name": "Medical equipment", "behaviour": "Always on" },
+    { "name": "Washer", "behaviour": "Switches itself off" },
+    { "name": "Dryer", "behaviour": "Switches itself off" },
+    { "name": "Dishwasher", "behaviour": "Switches itself off" },
+    { "name": "TV", "behaviour": "Can go off by itself" },
+    { "name": "Lamps", "behaviour": "Can go off by itself" },
+    { "name": "Iron", "behaviour": "Can go off by itself" }
+  ]
+}

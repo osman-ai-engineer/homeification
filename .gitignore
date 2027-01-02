@@ -1,0 +1,28 @@
+# Secrets for this computer
+.env
+
+# What the running package writes: the database's backups, and the watcher's alerts
+backups/
+alerts/
+
+# Java
+backend/target/
+
+# The website
+web/node_modules/
+web/dist/
+web/test-results/
+web/playwright-report/
+
+# Editors and the operating system
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Claude Code's local settings
+.claude/settings.local.json
+
+# TypeScript build cache
+web/tsconfig.tsbuildinfo

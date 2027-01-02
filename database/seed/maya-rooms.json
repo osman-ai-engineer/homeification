@@ -1,0 +1,24 @@
+{
+  "note": "Maya's list, as she sends it on Thursday night: 50 outlets, 45 inside and 5 outside, 40 lights, and 22 things to control from her phone. The fridge, the Wi-Fi router and the washer need nothing from us. The photos she sends are in the photos folder.",
+  "rooms": [
+    { "name": "Bedroom 1", "outside": false, "outlets": 5, "lights": 4, "pluggedIn": "TV, two lamps, iron", "toControl": "TV, left lamp, right lamp, iron" },
+    { "name": "Bedroom 2", "outside": false, "outlets": 4, "lights": 3, "pluggedIn": "Lamp, fan", "toControl": "Lamp, fan" },
+    { "name": "Bedroom 3", "outside": false, "outlets": 4, "lights": 3, "pluggedIn": "Lamp, fan", "toControl": "Lamp, fan" },
+    { "name": "Bedroom 4", "outside": false, "outlets": 4, "lights": 3, "pluggedIn": "Lamp", "toControl": "Lamp" },
+    { "name": "Bathroom 1", "outside": false, "outlets": 2, "lights": 3, "pluggedIn": "", "toControl": "" },
+    { "name": "Bathroom 2", "outside": false, "outlets": 2, "lights": 3, "pluggedIn": "", "toControl": "" },
+    { "name": "Living room", "outside": false, "outlets": 6, "lights": 5, "pluggedIn": "TV, two lamps, Wi-Fi router", "toControl": "TV, left lamp, right lamp" },
+    { "name": "Kitchen", "outside": false, "outlets": 6, "lights": 5, "pluggedIn": "Fridge, coffee machine, radio", "toControl": "Coffee machine, radio" },
+    { "name": "Pantry", "outside": false, "outlets": 1, "lights": 1, "pluggedIn": "", "toControl": "" },
+    { "name": "Finished basement", "outside": false, "outlets": 6, "lights": 5, "pluggedIn": "TV, two lamps, heater, washer", "toControl": "TV, left lamp, right lamp, heater" },
+    { "name": "Storage room", "outside": false, "outlets": 2, "lights": 1, "pluggedIn": "", "toControl": "" },
+    { "name": "Attached garage", "outside": false, "outlets": 3, "lights": 2, "pluggedIn": "Tools, charger", "toControl": "Tools, charger" },
+    { "name": "Front yard", "outside": true, "outlets": 2, "lights": 1, "pluggedIn": "String lights", "toControl": "String lights" },
+    { "name": "Backyard", "outside": true, "outlets": 3, "lights": 1, "pluggedIn": "Fountain", "toControl": "Fountain" }
+  ],
+  "photos": [
+    { "file": "kitchen-outlet.png", "kind": "Outlet", "room": "Kitchen" },
+    { "file": "storage-room-outlet.png", "kind": "Outlet", "room": "Storage room" },
+    { "file": "living-room-light.png", "kind": "Light socket", "room": "Living room" }
+  ]
+}

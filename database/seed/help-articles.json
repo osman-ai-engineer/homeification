@@ -1,0 +1,595 @@
+[
+  {
+    "slug": "what-homeification-does",
+    "title": "What Homeification does, and what it does not",
+    "category": "Getting started",
+    "summary": "We turn the home you already have into a smart home, without touching the wiring.",
+    "body": [
+      "We bring smart plugs, smart bulbs, motion sensors and a hub, and set them up to work together. You control them from an app on your phone.",
+      "We start after the outlet. We do no electrical wiring, and we don't install thermostats, door locks or alarms.",
+      "We don't make devices. The hub and its app come from a partner. We choose the smart devices, install them and make them work together."
+    ],
+    "keywords": [
+      "about",
+      "company",
+      "smart",
+      "home",
+      "devices",
+      "make",
+      "hub"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "what-a-smart-home-can-do",
+    "title": "What a smart home can do",
+    "category": "Getting started",
+    "summary": "Lights that switch themselves off, one button at bedtime, and your home on your phone.",
+    "body": [
+      "Lights can go off by themselves when a room is empty.",
+      "One button, Goodnight, can switch off the lights, the TV and the lamps.",
+      "An iron can go off when nobody is in the room. You can also switch any lamp or plug we install from your phone."
+    ],
+    "keywords": [
+      "examples",
+      "lights",
+      "goodnight",
+      "iron",
+      "phone",
+      "app",
+      "automate"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "the-first-call",
+    "title": "Your first call",
+    "category": "Getting started",
+    "summary": "A sales specialist calls you, usually within two working days.",
+    "body": [
+      "After you leave your details, a sales specialist calls to ask about your home and what you want it to do.",
+      "If you miss the call, we email you to ask for a good time.",
+      "At the end we read everything back to you. The rest of our team works from the same notes, so you never have to explain it again."
+    ],
+    "keywords": [
+      "call",
+      "phone",
+      "sales",
+      "team",
+      "contact"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "what-we-ask-for-and-why",
+    "title": "The details we ask for, and why",
+    "category": "Getting started",
+    "summary": "A zip code, your name, a phone number and an email address.",
+    "body": [
+      "We ask for your zip code first, to check that we work in your area.",
+      "We need your phone number to call you, and your email address in case we can't reach you.",
+      "If you only want information, you can read this website without leaving any details."
+    ],
+    "keywords": [
+      "details",
+      "personal",
+      "information",
+      "zip",
+      "code",
+      "phone",
+      "email"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "where-we-work",
+    "title": "Where we work",
+    "category": "Getting started",
+    "summary": "We work in central Pennsylvania. Give the chatbot your zip code, and it tells you at once.",
+    "body": [
+      "Our people drive to every customer, so we work only in central Pennsylvania.",
+      "Type your zip code in the chatbot. If we don't work in your area yet, we tell you before asking for anything else."
+    ],
+    "keywords": [
+      "area",
+      "zip",
+      "code",
+      "location",
+      "pennsylvania",
+      "serve"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "if-you-rent",
+    "title": "If you rent your home",
+    "category": "Getting started",
+    "summary": "Renters are welcome. We ask for a valid document, such as your lease.",
+    "body": [
+      "We work in homes you own and homes you rent. If you rent, we ask to see a valid document, such as your lease.",
+      "Nothing we install is part of the wiring, so you can take it all with you when you move. We can help you set it up again."
+    ],
+    "keywords": [
+      "rent",
+      "renter",
+      "tenant",
+      "lease",
+      "landlord",
+      "apartment",
+      "move"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "old-outlets",
+    "title": "Will it work in an old home?",
+    "category": "Getting started",
+    "summary": "In most old homes, yes. Your outlets can stay if they are in good condition.",
+    "body": [
+      "Our smart plugs go into the outlets you already have. Your photos or our visit show whether they fit.",
+      "Our plugs need outlets with three holes. If an outlet has only two, or isn't safe, a licensed electrician has to change it first. That isn't in our price.",
+      "We tell you which outlets those are before you pay for the project."
+    ],
+    "keywords": [
+      "old",
+      "house",
+      "outlet",
+      "fit",
+      "two",
+      "holes",
+      "three",
+      "compatible",
+      "plug"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "what-stays-on",
+    "title": "What we never switch off",
+    "category": "Getting started",
+    "summary": "The fridge, the freezer, the Wi-Fi router and medical equipment always stay on.",
+    "body": [
+      "Some things must always have power. We never cut the power to a fridge, a freezer, medical equipment, the Wi-Fi router or the hub.",
+      "Most washers, dryers and dishwashers switch themselves off when they finish, so they don't need a smart plug.",
+      "The TV, lamps and the iron can go off by themselves. We go through the list with you."
+    ],
+    "keywords": [
+      "fridge",
+      "refrigerator",
+      "freezer",
+      "router",
+      "medical",
+      "washer",
+      "dryer",
+      "dishwasher",
+      "always",
+      "on"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "check-your-home-yourself",
+    "title": "Check your home yourself",
+    "category": "Getting started",
+    "summary": "Count your outlets and lights, take a few photos, and send them to us. It's free.",
+    "body": [
+      "1. Go from room to room. Count the outlets and the lights.",
+      "2. Write down what is plugged into each outlet.",
+      "3. Take one photo of each kind of wall outlet, and one of each kind of light socket with the light off.",
+      "4. Only take photos from the outside. Don't open or unscrew anything.",
+      "5. If an outlet is burnt, broken or hot, stop using it and call us.",
+      "6. Send us your list and photos, with the private link in our email."
+    ],
+    "keywords": [
+      "guide",
+      "count",
+      "outlets",
+      "photos",
+      "check",
+      "home",
+      "free",
+      "list"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "talking-to-a-person",
+    "title": "Talking to a person",
+    "category": "Getting started",
+    "summary": "You can always ask to speak to a member of our team.",
+    "body": [
+      "You can ask for a person at any time. Our team answers on working days.",
+      "Everything you have told us is on your record, so you don't have to repeat it."
+    ],
+    "keywords": [
+      "human",
+      "person",
+      "agent",
+      "speak",
+      "contact",
+      "team"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "what-a-project-costs",
+    "title": "What a project costs",
+    "category": "Prices and payment",
+    "summary": "A typical home costs $3,000. Most projects cost between $1,500 and $5,000.",
+    "body": [
+      "Every home is different, so we have no fixed packages. The price depends on how many plugs, bulbs and sensors you want.",
+      "It includes the hardware, the installation, the app and a 12-month warranty.",
+      "If it's more than you want to spend, you can start with fewer rooms."
+    ],
+    "keywords": [
+      "price",
+      "cost",
+      "how",
+      "much",
+      "budget",
+      "expensive"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "your-quote",
+    "title": "Your quote",
+    "category": "Prices and payment",
+    "summary": "One fixed price, with every smart device listed. It's valid for 30 days.",
+    "body": [
+      "We work out your quote from your list and photos, or from our visit. It shows every smart device, how many you need and what each one costs.",
+      "If something in your home needs an electrician first, the quote says so.",
+      "After you sign, the price changes only if you agree in writing."
+    ],
+    "keywords": [
+      "quote",
+      "fixed",
+      "price",
+      "estimate",
+      "valid",
+      "30",
+      "days"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "when-you-pay",
+    "title": "When you pay",
+    "category": "Prices and payment",
+    "summary": "Half when you sign, and the other half after you have tested everything.",
+    "body": [
+      "The first call, our guide and your quote are free. A home visit costs $199, paid when you book, and we take it off the price if you go ahead.",
+      "You pay half the price when you sign, less the $199 if we made a visit. We order your hardware after that.",
+      "You pay the other half only after you have tested everything and every answer is Yes."
+    ],
+    "keywords": [
+      "payment",
+      "pay",
+      "half",
+      "deposit",
+      "fees",
+      "free"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "refunds",
+    "title": "Refunds",
+    "category": "Prices and payment",
+    "summary": "What we refund, and who approves it.",
+    "body": [
+      "Only the customer who paid can ask for a refund, and we confirm who you are first.",
+      "If you book a visit and cancel at least one day before, we refund the $199. We also refund it if nothing you want is possible.",
+      "If you cancel your project at least two working days before installation, you get a full refund, less the $199 if we made a visit.",
+      "A customer support specialist can approve refunds of up to $100 in total per customer. Anything above that needs approval from the customer support manager."
+    ],
+    "keywords": [
+      "refund",
+      "money",
+      "back",
+      "approval",
+      "limit"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "home-visit",
+    "title": "If you'd like us to check your home",
+    "category": "Home visit",
+    "summary": "An installation specialist checks your home for you. It costs $199, taken off the price if you go ahead.",
+    "body": [
+      "If you don't want to do the check yourself, we can visit. An installation specialist counts your outlets and lights, checks which ones our plugs and bulbs fit, and takes photos.",
+      "We don't open outlets or test the wiring.",
+      "Please make sure an adult is home. If nobody is, we call you and wait 15 minutes. After that, it counts as a late cancellation."
+    ],
+    "keywords": [
+      "visit",
+      "home",
+      "check",
+      "book",
+      "199",
+      "appointment"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "cancelling-a-home-visit",
+    "title": "Moving or cancelling a visit",
+    "category": "Home visit",
+    "summary": "Free at least one day before. Later than that, the $199 is not refunded.",
+    "body": [
+      "You can move a visit for free, at least one day before.",
+      "If you cancel at least one day before, we refund the $199. Later than that, we don't.",
+      "If we have to cancel, you pick a new time for free, or get your money back."
+    ],
+    "keywords": [
+      "cancel",
+      "move",
+      "reschedule",
+      "visit",
+      "late",
+      "change"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "the-agreement",
+    "title": "The agreement, and changes after you sign",
+    "category": "Your project",
+    "summary": "One agreement says what you get, what it costs, when you pay and how you can cancel.",
+    "body": [
+      "The first lines say the important things in plain words. Read them before you sign, and ask us about anything that isn't clear.",
+      "You pick your installation day when you sign, from the days that are open.",
+      "If you want something new later, we show you the extra cost, and add it only if you agree in writing."
+    ],
+    "keywords": [
+      "agreement",
+      "contract",
+      "sign",
+      "change",
+      "add"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "cancelling-a-project",
+    "title": "Cancelling a project after you sign",
+    "category": "Your project",
+    "summary": "Cancel at least two working days before installation for a full refund, less the $199 if we made a visit.",
+    "body": [
+      "Tell us at least two working days before your installation day, and we refund everything you paid, less the $199 if we made a visit.",
+      "If you cancel later than that, the customer support manager decides."
+    ],
+    "keywords": [
+      "cancel",
+      "project",
+      "stop",
+      "full",
+      "refund"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "installation-day",
+    "title": "What to expect on installation day",
+    "category": "Your project",
+    "summary": "We go from room to room, and nobody touches a wire.",
+    "body": [
+      "The day before, we email you who is coming and when.",
+      "We set up the hub near your Wi-Fi router, then go through each room: plugs into outlets, bulbs into lights, sensors on walls. We put a cover with a button over your light switches, so the bulbs always have power.",
+      "We help you set up the app. You choose your own password, and we never ask for it.",
+      "Please make sure an adult is home."
+    ],
+    "keywords": [
+      "installation",
+      "install",
+      "day",
+      "switch",
+      "cover",
+      "app",
+      "password"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "test-your-home",
+    "title": "Test your home before you pay",
+    "category": "Your project",
+    "summary": "You try everything you asked for. You pay the last half only when every answer is Yes.",
+    "body": [
+      "After the installation you get a list of everything you asked for. Try each one while your family is at home, and answer Yes or No.",
+      "If an answer is No, we come back and fix it for free. If we can't make a smart device work, we take it out, and take its price off your last payment.",
+      "When every answer is Yes, you sign the list and pay the other half."
+    ],
+    "keywords": [
+      "test",
+      "list",
+      "check",
+      "try",
+      "yes",
+      "no",
+      "fix"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "warranty-and-returns",
+    "title": "Warranty and returns",
+    "category": "Your project",
+    "summary": "12 months on our installation and the hardware we supplied.",
+    "body": [
+      "Your warranty starts when you sign the test list. If hardware we supplied is faulty, we replace it for free.",
+      "You can return unopened hardware within 30 days of your last payment. We refund it in full once we receive it.",
+      "The warranty doesn't cover devices you already owned."
+    ],
+    "keywords": [
+      "warranty",
+      "return",
+      "faulty",
+      "broken",
+      "replace",
+      "unopened"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "get-help",
+    "title": "Getting help after your installation",
+    "category": "Your project",
+    "summary": "Open your page on our website, choose Help, and tell us what happened.",
+    "body": [
+      "Write it in your own words. A customer support specialist answers on the next working day.",
+      "They can see what we installed and where, so you don't have to explain your home again.",
+      "If the answer doesn't help, write back and we'll call you. We close your question when you say it's solved. If we don't hear from you, we ask once more, then close it after a week. You can always open it again."
+    ],
+    "keywords": [
+      "help",
+      "question",
+      "ticket",
+      "problem",
+      "support"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "support-packages",
+    "title": "Support after the first 30 days",
+    "category": "Your project",
+    "summary": "Plus is $12 a month, and Care is $25 a month. Both are optional.",
+    "body": [
+      "Your first 30 days of help are included. They start when you sign the test list.",
+      "Plus gives you personal help from a customer support specialist, including changes to your routines.",
+      "Care gives you the same, answered first, and a yearly review call.",
+      "Your 12-month warranty goes on without a package, and these help articles are always free."
+    ],
+    "keywords": [
+      "support",
+      "package",
+      "plus",
+      "care",
+      "monthly",
+      "subscription"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "energy-savings-estimates",
+    "title": "Energy savings are estimates",
+    "category": "Your project",
+    "summary": "Lights that switch themselves off use less energy. We don't promise how much.",
+    "body": [
+      "How much you save depends on how you use your home, the weather and energy prices.",
+      "So any figure we give you is an estimate, never a promise."
+    ],
+    "keywords": [
+      "energy",
+      "savings",
+      "bill",
+      "electricity",
+      "lower"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "whose-problem-is-it",
+    "title": "Whose problem is it?",
+    "category": "Your project",
+    "summary": "We fix our own work and the hardware we supplied. We tell you when a problem belongs to someone else.",
+    "body": [
+      "We are responsible for our installation, the routines we set up and the hardware we supplied.",
+      "The partner that makes the hub is responsible for its app. Your internet company is responsible for your internet. A licensed electrician has to fix your outlets and wiring.",
+      "When a problem isn't ours, we say so and explain who to contact."
+    ],
+    "keywords": [
+      "responsible",
+      "problem",
+      "hub",
+      "app",
+      "internet",
+      "wi-fi",
+      "electrician"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "emergencies",
+    "title": "Emergencies",
+    "category": "Safety and privacy",
+    "summary": "We are not an emergency service. In an emergency, call 911.",
+    "body": [
+      "If you see smoke or fire, or smell gas, leave your home and call 911. Don't wait for a reply from us.",
+      "If an outlet is hot or smells of burning, leave it alone and call a licensed electrician. If there is smoke or fire, call 911 first.",
+      "A smart home doesn't replace smoke alarms or the emergency services."
+    ],
+    "keywords": [
+      "emergency",
+      "911",
+      "fire",
+      "smoke",
+      "gas",
+      "burning",
+      "hot"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "locks-alarms-cameras",
+    "title": "Locks, alarms and cameras",
+    "category": "Safety and privacy",
+    "summary": "We don't install them, and our sensors are not cameras.",
+    "body": [
+      "We don't install door locks, alarms or cameras, and we can't unlock a door for anyone.",
+      "Our sensors only notice movement. They don't take pictures or record sound."
+    ],
+    "keywords": [
+      "lock",
+      "alarm",
+      "camera",
+      "door",
+      "unlock",
+      "sensor",
+      "record"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "wiring",
+    "title": "Why we don't do electrical wiring",
+    "category": "Safety and privacy",
+    "summary": "Wiring can injure you or start a fire. It's a job for a licensed electrician.",
+    "body": [
+      "We start after the outlet, so we never open an outlet, a switch or an electrical panel.",
+      "We also never explain how to do wiring, by chat, phone or email. If yours needs work, please call a licensed electrician."
+    ],
+    "keywords": [
+      "wiring",
+      "electrical",
+      "electrician",
+      "outlet",
+      "panel",
+      "wire"
+    ],
+    "updated_on": "2027-01-04"
+  },
+  {
+    "slug": "your-privacy",
+    "title": "Your privacy, and how we confirm who you are",
+    "category": "Safety and privacy",
+    "summary": "We discuss your home only with you.",
+    "body": [
+      "Your own page opens only after you sign in with your email address and your password. Before we talk about your home on the phone, we confirm who you are.",
+      "We never share your details with anyone who asks about you, including family and neighbors.",
+      "You can ask us to delete your details. We delete everything the law doesn't make us keep."
+    ],
+    "keywords": [
+      "privacy",
+      "code",
+      "identity",
+      "delete",
+      "details",
+      "share",
+      "data"
+    ],
+    "updated_on": "2027-01-04"
+  }
+]

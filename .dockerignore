@@ -1,0 +1,15 @@
+.git
+**/.env
+**/.env.*
+**/node_modules
+**/dist
+**/target
+web/test-results
+web/playwright-report
+docs
+backups
+alerts
+ops
+.vscode
+.claude
+*.md

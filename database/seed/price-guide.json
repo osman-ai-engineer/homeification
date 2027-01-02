@@ -1,0 +1,11 @@
+{
+  "note": "The price guide as the customer's journey gives it. Prices are in whole dollars here, and saved in cents. The backend loads it into an empty table, and again when the demo starts over.",
+  "pieces": [
+    { "key": "plug-inside", "name": "Smart plugs, inside", "unit": "each", "price": 25 },
+    { "key": "plug-outside", "name": "Smart plugs, outside (weatherproof)", "unit": "each", "price": 50 },
+    { "key": "bulb", "name": "Smart bulbs", "unit": "each", "price": 20 },
+    { "key": "sensor", "name": "Sensors that turn off the lights", "unit": "a room", "price": 50 },
+    { "key": "hub", "name": "Hub", "unit": "a home", "price": 200 },
+    { "key": "installation", "name": "Installation, app, set-up and switch covers", "unit": "a home", "price": 800 }
+  ]
+}

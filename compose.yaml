@@ -1,0 +1,99 @@
+# Starts the whole of Homeification on this computer with one command:
+#   docker compose up -d --build
+# Then open http://localhost:8080
+#
+# Four services: the database, the package (website and backend), the daily backup and the watcher.
+# docs/running-as-a-cloud-would.md lists every setting.
+#
+# To work on the code instead, start only the database:
+#   docker compose up -d db
+# and run the backend and the website from their own folders (see README.md).
+
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: homeification
+      POSTGRES_USER: homeification
+      POSTGRES_PASSWORD: ${HOMEIFICATION_DB_PASSWORD:-homeification-local}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - homeification-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U homeification -d homeification"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  app:
+    build: .
+    # Started again by itself when it stops or the computer restarts. "watch" raises the alert.
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      HOMEIFICATION_DB_URL: jdbc:postgresql://db:5432/homeification
+      HOMEIFICATION_DB_USER: homeification
+      HOMEIFICATION_DB_PASSWORD: ${HOMEIFICATION_DB_PASSWORD:-homeification-local}
+      HOMEIFICATION_ADMIN_PASSWORD: ${HOMEIFICATION_ADMIN_PASSWORD:-}
+      # The admin as a button on the sign-in page. On a public site: "off", or anyone has the admin's powers.
+      HOMEIFICATION_DEMO_ADMIN_BUTTON: ${HOMEIFICATION_DEMO_ADMIN_BUTTON:-on}
+      # Behind an HTTPS load balancer: "true" and "native". On this computer, over http: off.
+      HOMEIFICATION_COOKIE_SECURE: ${HOMEIFICATION_COOKIE_SECURE:-false}
+      HOMEIFICATION_FORWARD_HEADERS: ${HOMEIFICATION_FORWARD_HEADERS:-none}
+      HOMEIFICATION_RATE_LIMITS: ${HOMEIFICATION_RATE_LIMITS:-1}
+      HOMEIFICATION_NIGHTLY_RESET_CRON: ${HOMEIFICATION_NIGHTLY_RESET_CRON:-0 0 3 * * *}
+      # One JSON object for each log line, as a cloud's log service reads them. "" gives plain lines.
+      LOGGING_STRUCTURED_FORMAT_CONSOLE: ${HOMEIFICATION_LOG_FORMAT:-ecs}
+    ports:
+      - "127.0.0.1:8080:8080"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:8080/actuator/health | grep -q UP"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+      start_period: 60s
+
+  # A backup of the database every day, in the folder "backups". docs/backups.md says how to restore one.
+  backup:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      PGHOST: db
+      PGUSER: homeification
+      PGPASSWORD: ${HOMEIFICATION_DB_PASSWORD:-homeification-local}
+      PGDATABASE: homeification
+      HOMEIFICATION_BACKUP_HOUR: ${HOMEIFICATION_BACKUP_HOUR:-2}
+      HOMEIFICATION_BACKUPS_KEPT: ${HOMEIFICATION_BACKUPS_KEPT:-14}
+    volumes:
+      - ./ops:/ops:ro
+      - ./backups:/backups
+    command: ["sh", "/ops/backup.sh", "daily"]
+
+  # Asks the health check every 30 seconds, and writes an alert when the website is down. docs/watching.md
+  watch:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      PGHOST: db
+      PGUSER: homeification
+      PGPASSWORD: ${HOMEIFICATION_DB_PASSWORD:-homeification-local}
+      PGDATABASE: homeification
+      HOMEIFICATION_WATCH_URL: http://app:8080/actuator/health
+      HOMEIFICATION_WATCH_SECONDS: ${HOMEIFICATION_WATCH_SECONDS:-30}
+    volumes:
+      - ./ops:/ops:ro
+      - ./alerts:/alerts
+    command: ["sh", "/ops/watch.sh"]
+
+volumes:
+  homeification-data:

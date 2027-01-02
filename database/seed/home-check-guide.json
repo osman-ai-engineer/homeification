@@ -1,0 +1,11 @@
+{
+  "note": "\"Check your home yourself\" as the customer's journey gives it, word for word. The backend loads it into an empty table, and again when the demo starts over.",
+  "steps": [
+    { "whatToDo": "Go from room to room. Count the outlets and the lights." },
+    { "whatToDo": "Write down what is plugged into each outlet." },
+    { "whatToDo": "Take one photo of each kind of wall outlet, and one of each kind of light socket with the light off.", "whatToPhotograph": "One of each kind of wall outlet, and one of each kind of light socket" },
+    { "whatToDo": "Only take photos from the outside. Don't open or unscrew anything." },
+    { "whatToDo": "If an outlet is burnt, broken or hot, stop using it and call us." },
+    { "whatToDo": "Send us your list and photos." }
+  ]
+}
